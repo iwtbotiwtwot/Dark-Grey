@@ -1,0 +1,48 @@
+<?xml version="1.0"?>
+<changelogs>
+Chromium changeLogs from ]194540 to 194542]
+
+<log>
+<logentry
+   revision="194541">
+<author>kjellander@google.com</author>
+<date>2013-04-17T07:01:57.987130Z</date>
+<msg>Revert 194504 "Fix build break"
+
+&gt; Fix build break
+&gt; R=shishir
+&gt; 
+&gt; Review URL: https://codereview.chromium.org/14307004
+
+TBR=tburkard@chromium.org
+
+Review URL: https://codereview.chromium.org/13933017</msg>
+</logentry>
+<logentry
+   revision="194542">
+<author>kjellander@google.com</author>
+<date>2013-04-17T07:11:50.251507Z</date>
+<msg>Revert 194541 "Revert 194504 "Fix build break""
+
+&gt; Revert 194504 "Fix build break"
+&gt; 
+&gt; &gt; Fix build break
+&gt; &gt; R=shishir
+&gt; &gt; 
+&gt; &gt; Review URL: https://codereview.chromium.org/14307004
+&gt; 
+&gt; TBR=tburkard@chromium.org
+&gt; 
+&gt; Review URL: https://codereview.chromium.org/13933017
+
+TBR=kjellander@google.com
+
+Review URL: https://codereview.chromium.org/14235016</msg>
+</logentry>
+</log>
+
+No new ChangeLogs on WebKit
+
+No new ChangeLogs on V8
+
+</changelogs>
